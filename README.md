@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/snapos-distro/SnapOS"><img src="card-SnapOS-2.svg" alt="SnapOS" width="32%"></a>
-  <a href="https://github.com/snapos-distro/snapos-updates"><img src="card-snapos-updates-2.svg" alt="snapos-updates" width="32%"></a>
+  <a href="https://github.com/Juco7L7/Colmeia-Macro"><img src="card-colmeia-macro.svg" alt="Colmeia-Macro" width="32%"></a>
   <a href="https://github.com/snapos-distro/snapos-distro.github.io"><img src="card-snapos-distro-2.svg" alt="snapos-distro.github.io" width="32%"></a>
 </p>
 
@@ -23,32 +23,17 @@
 | 🐧 **OS** | NixOS, Gentoo, Source Mage, and the one I make: SnapOS |
 | 🖥️ **Desktop** | Xfce |
 | ⚙️ **Language** | C |
-| 🎧 **Off the screen** | music production, soldering, hardware hacking |
+| 🎮 **Hobbies** | gaming, music production, soldering, hardware hacking |
 
 ## 🚀 What I am working on
 
 <table>
-  <tr><th colspan="3" align="left"><a href="https://snapos-distro.github.io"><img src="snapos-head-2.svg" alt="SnapOS, snapos-distro.github.io" height="34"></a></th></tr>
+  <tr><th colspan="3" align="left"><a href="https://github.com/Juco7L7/Colmeia-Macro"><img src="colmeia-head.svg" alt="Colmeia, Bee Swarm Simulator macro" height="34"></a></th></tr>
   <tr><th align="left">Project</th><th align="left">About</th><th align="left">Status</th></tr>
   <tr>
-    <td>📁 <a href="https://github.com/snapos-distro/SnapOS"><b>SnapOS</b></a></td>
-    <td>The distribution: releases and installer images</td>
-    <td><img alt="latest release" src="https://img.shields.io/github/v/release/snapos-distro/SnapOS?display_name=release&label=&color=e22a1c"></td>
-  </tr>
-  <tr>
-    <td>📁 <a href="https://github.com/snapos-distro/snapos-test"><b>snapos-test</b></a></td>
-    <td>Where SnapOS is built and tested before a release</td>
-    <td><img alt="build" src="https://img.shields.io/github/actions/workflow/status/snapos-distro/snapos-test/build-nixos-iso.yml?branch=main&label=build"></td>
-  </tr>
-  <tr>
-    <td>📁 <a href="https://github.com/snapos-distro/snapos-updates"><b>snapos-updates</b></a></td>
-    <td>What installed systems update from</td>
-    <td><img alt="updates" src="https://img.shields.io/github/v/release/snapos-distro/snapos-updates?label=&color=555555"></td>
-  </tr>
-  <tr>
-    <td>📁 <a href="https://github.com/snapos-distro/snapos-distro.github.io"><b>snapos-distro.github.io</b></a></td>
-    <td>The website, news and the handbook</td>
-    <td><img alt="website" src="https://img.shields.io/website?url=https%3A%2F%2Fsnapos-distro.github.io&label=&up_message=online&up_color=2ea44f"></td>
+    <td>📁 <a href="https://github.com/Juco7L7/Colmeia-Macro"><b>Colmeia-Macro</b></a></td>
+    <td>Open-source Bee Swarm Simulator macro in C and Lua, with a local AI Gather</td>
+    <td><img alt="beta" src="https://img.shields.io/badge/-beta-f35433"></td>
   </tr>
 </table>
 
